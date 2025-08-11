@@ -1,0 +1,42 @@
+
+<% layout('/layouts/boilerplate')%> 
+
+<body>
+    <div class="row">
+    <h1 class="col-6 offset-3 mb-4 mt-4 ">Login</h1>
+  <div class="offset-3 col-6">
+
+   <form action="/login" method="post" novalidate  class="needs-validation">
+    <div class="mb-3">
+        <label for="username" class="form-label">Username</label>
+        <input type="text" name="username" id="username" class="form-control " required/>
+        
+    </div>  
+  
+    <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <input type="password" name="password" id="password" class="form-control " required/>
+       
+    </div>
+    <button class="btn btn-success">Login</button></iv>
+   </form> 
+    </div>
+      </div>
+      <script>
+  // Bootstrap form validation
+  (() => {
+    'use strict';
+    const forms = document.querySelectorAll('.needs-validation');
+    Array.from(forms).forEach(form => {
+      form.addEventListener('submit', event => {
+        if (!form.checkValidity()) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+        form.classList.add('was-validated');
+      }, false);
+    });
+  })();
+</script>
+
+</body>
